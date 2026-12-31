@@ -16,12 +16,12 @@ import os
 from pathlib import Path
 
 # One sentence, one line. The bus is not sorry. The bus is three minutes up,
-# the engine has finally warmed, and it would like the judge to agree that
-# stopping would have been showing off.
+# the engine has finally warmed, its mirror is still folded in from the depot,
+# and it would like the judge to agree that stopping would have been showing off.
 EXCUSE = (
     "I saw you waving, mate — I was three minutes up on the 4:15 with the "
-    "engine finally warm, and honestly, stopping would've been showing off; "
-    "judge, you'd have done the same."
+    "engine finally warm and the mirror still folded in from the depot, and "
+    "honestly, stopping would've been showing off; judge, you'd have done the same."
 )
 
 MAX_CHARS = 280
